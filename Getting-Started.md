@@ -29,7 +29,7 @@ pytest
 
 ## 5. 예제 앱 실행
 ```bash
-PYTHONPATH=src python -m donga_app.main
+python src/donga_app/main.py
 # 출력: Hello, world!
 ```
 
